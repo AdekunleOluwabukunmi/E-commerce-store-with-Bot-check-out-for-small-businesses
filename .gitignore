@@ -1,0 +1,16 @@
+# Temporary files
+temp_pid/
+netlify/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+*.suo
+*.user
+
+# Archives (keep the source files, not zips)
+*.zip
